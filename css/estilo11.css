@@ -1,0 +1,39 @@
+
+.boton{
+     width: 75px;
+    height: 25px;
+    background-color:rgba(0, 4, 255, 0.644);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+.boton:hover{
+    
+    background-color:white ;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    
+
+}
+a{
+    text-decoration: none;
+}
+.contenedor{
+    display: flex;
+    justify-content: space-around; /* distribuye los elementos uniformemente de manera horizontal*/
+    align-items: center; /*centra verticalmente*/
+    height: 100vh; /*toma toda la altura de la pantalla*/
+    background-color: blanchedalmond;
+    flex-direction: row-reverse; /* hacia donde se dirigen los contenedores*/
+}
+.caja{
+    width: 150px;
+    height: 150px;
+    background-color: cornflowerblue;
+    color: white;
+    font-size: 20px; /*tamaño*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-weight: bold;
+}

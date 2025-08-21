@@ -1,0 +1,523 @@
+body{
+ background-image: url(/img/fondo\ negro.jpg);
+
+}
+
+.boton{
+     width: 75px;
+    height: 25px;
+    background-color:rgba(0, 4, 255, 0.644);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+.boton:hover{
+    
+    background-color:white ;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    
+
+}
+a{
+    text-decoration: none;
+}
+.contenedor{
+    gap: 20px;
+    display: flex;
+    
+    align-items: center;
+    color: white;
+    text-align: center;
+    
+}
+.contenido1 {
+   text-align: center;
+    color: white;
+    background-color: blueviolet;
+    font-family: "Winky Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+        
+    
+        }
+  
+     
+     .contenido2{
+       text-align: center;
+    color: white;
+    background-color: blue;
+     font-family: "Boldonse", system-ui;
+     font-weight: 200;
+    font-style: normal;
+    width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+    
+     }
+     .contenedor2{
+        gap: 20px;
+        display: flex;
+    
+        align-items: center;
+        text-align: center;
+     }
+     .contenido3{
+        text-align: center;
+         color: white;
+        background-color: brown;
+        font-family: "Tektur", sans-serif;
+        font-optical-sizing: auto;
+         font-weight: weight;
+         font-style: normal;
+         font-variation-settings:"wdth" 100;
+         width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+  }
+  .contenido4{
+    text-align: center;
+    color: white;
+    background-color: rgb(204, 5, 5);
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+  
+  }
+  
+  .contenido5{
+
+    text-align: center;
+    color: white;
+    background-color: chocolate;
+        font-family: "Bebas Neue", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+      }
+      
+      .contenedor3{
+        gap: 20px;
+        align-items: center;
+        display: flex;
+    
+        text-align: center;
+
+      }
+      
+      .contenido6{
+         text-align: center;
+    color: white;
+    background-color: rgb(255, 0, 157);
+        
+            font-family: "Barriecito", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+    
+          
+      }
+      
+      .contenido7{
+        text-align: center;
+        color: white;
+        background-color: rgb(0, 130, 153);
+            font-family: "Pacifico", cursive;
+            font-weight: 400;
+            font-style: normal;
+            width: 100vh;
+            padding: 20px;
+             border-radius: 8px;
+          
+          
+      }
+      
+      .contenido8{
+        text-align: center;
+        color: white;
+        background-color: rgb(184, 89, 0);
+        font-family: "Shafarik", system-ui;
+            font-weight: 400;
+            font-style: normal;
+           width: 100vh;
+            padding: 20px;
+             border-radius: 8px;
+          }
+          
+          .contenido9{
+            text-align: center;
+            color: white;
+            background-color: rgb(20, 150, 9);
+                font-family: "Shadows Into Light", cursive;
+                font-weight: 400;
+                font-style: normal;
+                width: 100vh;
+                padding: 20px;
+                 border-radius: 8px;
+              
+              
+          }
+          @media (max-width:600px){ 
+            body{
+ background-image: url(/img/fondo\ negro.jpg);
+
+}
+
+.boton{
+     width: 100px;
+    height: 40px;
+    background-color:rgba(0, 4, 255, 0.644);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+.boton:hover{
+    
+    background-color:white ;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    
+
+}
+a{
+    text-decoration: none;
+}
+.contenedor{
+  width: 100%;
+  height: auto;
+    gap: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    text-align: center;
+    
+}
+.contenido1 {
+   text-align: center;
+    color: white;
+    background-color: blueviolet;
+    font-family: "Winky Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    width: 100%;
+        padding: 20px;
+         border-radius: 8px;
+        
+    
+        }
+  
+     
+     .contenido2{
+       text-align: center;
+    color: white;
+    background-color: blue;
+     font-family: "Boldonse", system-ui;
+     font-weight: 200;
+    font-style: normal;
+    width: 100%;
+        padding: 20px;
+         border-radius: 8px;
+    
+     }
+     .contenedor2{
+       width: 100%;
+  height: auto;
+        gap: 20px;
+        display: flex;
+         flex-direction: column;
+        align-items: center;
+        text-align: center;
+     }
+     .contenido3{
+        text-align: center;
+         color: white;
+        background-color: brown;
+        font-family: "Tektur", sans-serif;
+        font-optical-sizing: auto;
+         font-weight: weight;
+         font-style: normal;
+         font-variation-settings:"wdth" 100;
+         width: 100%;
+        padding: 20px;
+         border-radius: 8px;
+  }
+  .contenido4{
+    text-align: center;
+    color: white;
+    background-color: rgb(204, 5, 5);
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    width: 100%;
+        padding: 20px;
+         border-radius: 8px;
+  
+  }
+  
+  .contenido5{
+
+    text-align: center;
+    color: white;
+    background-color: chocolate;
+        font-family: "Bebas Neue", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        width: 100%;
+        padding: 20px;
+         border-radius: 8px;
+      }
+      
+      .contenedor3{
+         width: 100%;
+  height: auto;
+        gap: 20px;
+        align-items: center;
+        display: flex;
+         flex-direction: column;
+        text-align: center;
+
+      }
+      
+      .contenido6{
+         text-align: center;
+    color: white;
+    background-color: rgb(255, 0, 157);
+        
+            font-family: "Barriecito", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            width: 100%;
+        padding: 20px;
+         border-radius: 8px;
+    
+          
+      }
+      
+      .contenido7{
+        text-align: center;
+        color: white;
+        background-color: rgb(0, 130, 153);
+            font-family: "Pacifico", cursive;
+            font-weight: 400;
+            font-style: normal;
+            width: 100%;
+              height: auto;
+            padding: 20px;
+             border-radius: 8px;
+          
+          
+      }
+      
+      .contenido8{
+        text-align: center;
+        color: white;
+        background-color: rgb(184, 89, 0);
+        font-family: "Shafarik", system-ui;
+            font-weight: 400;
+            font-style: normal;
+           width: 100%;
+             height: auto;
+            padding: 20px;
+             border-radius: 8px;
+          }
+          
+          .contenido9{
+            text-align: center;
+            color: white;
+            background-color: rgb(20, 150, 9);
+                font-family: "Shadows Into Light", cursive;
+                font-weight: 400;
+                font-style: normal;
+                width: 100%;
+                  height: auto;
+                padding: 20px;
+                 border-radius: 8px;
+              
+              
+          }
+          }
+          @media (max-width:901px){
+            body{
+ background-image: url(/img/fondo\ negro.jpg);
+
+}
+
+.boton{
+     width: 75px;
+    height: 25px;
+    background-color:rgba(0, 4, 255, 0.644);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+.boton:hover{
+    
+    background-color:white ;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    
+
+}
+a{
+    text-decoration: none;
+}
+.contenedor{
+    gap: 20px;
+    display: flex;
+     
+    align-items: center;
+    color: white;
+    text-align: center;
+    
+}
+.contenido1 {
+   text-align: center;
+    color: white;
+    background-color: blueviolet;
+    font-family: "Winky Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+        
+    
+        }
+  
+     
+     .contenido2{
+       text-align: center;
+    color: white;
+    background-color: blue;
+     font-family: "Boldonse", system-ui;
+     font-weight: 200;
+    font-style: normal;
+    width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+    
+     }
+     .contenedor2{
+        gap: 20px;
+        display: flex;
+       
+        align-items: center;
+        text-align: center;
+     }
+     .contenido3{
+        text-align: center;
+         color: white;
+        background-color: brown;
+        font-family: "Tektur", sans-serif;
+        font-optical-sizing: auto;
+         font-weight: weight;
+         font-style: normal;
+         font-variation-settings:"wdth" 100;
+         width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+  }
+  .contenido4{
+    text-align: center;
+    color: white;
+    background-color: rgb(204, 5, 5);
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+  
+  }
+  
+  .contenido5{
+
+    text-align: center;
+    color: white;
+    background-color: chocolate;
+        font-family: "Bebas Neue", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+      }
+      
+      .contenedor3{
+        gap: 20px;
+        align-items: center;
+        display: flex;
+        
+        text-align: center;
+
+      }
+      
+      .contenido6{
+         text-align: center;
+    color: white;
+    background-color: rgb(255, 0, 157);
+        
+            font-family: "Barriecito", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            width: 100vh;
+        padding: 20px;
+         border-radius: 8px;
+    
+          
+      }
+      
+      .contenido7{
+        text-align: center;
+        color: white;
+        background-color: rgb(0, 130, 153);
+            font-family: "Pacifico", cursive;
+            font-weight: 400;
+            font-style: normal;
+            width: 100vh;
+            padding: 20px;
+             border-radius: 8px;
+          
+          
+      }
+      
+      .contenido8{
+        text-align: center;
+        color: white;
+        background-color: rgb(184, 89, 0);
+        font-family: "Shafarik", system-ui;
+            font-weight: 400;
+            font-style: normal;
+           width: 100vh;
+            padding: 20px;
+             border-radius: 8px;
+          }
+          
+          .contenido9{
+            text-align: center;
+            color: white;
+            background-color: rgb(20, 150, 9);
+                font-family: "Shadows Into Light", cursive;
+                font-weight: 400;
+                font-style: normal;
+                width: 100vh;
+                padding: 20px;
+                 border-radius: 8px;
+              
+              
+          }
+          }

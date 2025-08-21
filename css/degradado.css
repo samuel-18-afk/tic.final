@@ -1,0 +1,42 @@
+.boton{
+     width: 75px;
+    height: 25px;
+    background-color:rgba(0, 4, 255, 0.644);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+.boton:hover{
+    
+    background-color:white ;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    
+
+}
+a{
+    text-decoration: none;
+}
+.uno{
+    padding: 200px;
+    background: linear-gradient(to right, rgb(218, 18, 18), orange, yellow);
+}
+.dos{
+ padding: 200px;
+ background: radial-gradient( blue, red, blue);
+}
+.tres{
+    padding: 200px;
+    background: conic-gradient(purple, white);
+}
+.cuatro{
+    padding: 200px;
+    background: linear-gradient(to bottom, rgb(3, 83, 17),rgb(79, 233, 59));
+}
+.cinco{
+    padding: 200px;
+    background: linear-gradient(to left, rgb(84, 236, 229), rgb(0, 48, 87));
+}
+.seis{
+    padding: 200px;
+    background: linear-gradient(to top, rgb(202, 189, 11),rgba(4, 29, 141, 0.822));
+}
